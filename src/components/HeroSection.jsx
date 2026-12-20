@@ -60,7 +60,7 @@ const HeroSection = () => {
               <div className="border-t border-app pt-3">
                 <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted">Stack</div>
                 <div className="font-mono text-xs md:text-sm mt-1">
-                  Spring Boot · Angular 17 · Laravel 11 · MySQL · Azure AI
+                  Next.js · Spring Boot · Angular 17 · Flutter · Neon · Azure AI
                 </div>
               </div>
               <div className="border-t border-app pt-3">

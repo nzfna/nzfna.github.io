@@ -18,8 +18,8 @@ const certs = [
   },
   {
     title: "Belajar Dasar AI",
-    provider: "Pijak x IBM SkillsBuild X Dicoding",
-    date: "July 2026",
+    provider: "Pijak × IBM SkillsBuild × Dicoding",
+    date: "Juli 2026",
     verify: "dicoding.com/certificates/JLX1V8OJJZ72",
     href: "https://dicoding.com/certificates/JLX1V8OJJZ72",
   },

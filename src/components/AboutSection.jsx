@@ -27,7 +27,7 @@ const AboutSection = () => {
           </h2>
 
           <p className="mt-8 md:mt-10 text-base md:text-lg leading-relaxed text-muted max-w-2xl">
-            Cepat belajar, detail-oriented, terbiasa membangun sistem dari database hingga UI. Berpengalaman dengan Spring Boot + Angular untuk sistem ticketing berbasis JWT, dan Laravel 11 untuk platform edukasi investasi hijau dengan anti-spam device fingerprinting & gamifikasi literasi. Tersertifikasi Gen AI Microsoft Azure.
+            Cepat belajar, detail-oriented, terbiasa membangun sistem dari database hingga UI — mandiri maupun dalam tim. Berpengalaman dengan Spring Boot + Angular untuk sistem ticketing berbasis JWT, Laravel 11 untuk platform edukasi investasi hijau, serta produk live berbasis Next.js, Express, Flutter dan Kotlin: NEXA, Pandan Jogja, WarungFlow, dan PinjamKita. Tersertifikasi Gen AI Microsoft Azure.
           </p>
         </motion.div>
 
@@ -41,10 +41,11 @@ const AboutSection = () => {
           <ul className="space-y-6 font-mono text-sm">
             {[
               ["01", "Full-Stack Web Development"],
-              ["02", "Backend Architecture (Spring Boot / Laravel)"],
-              ["03", "Frontend Engineering (Angular / Alpine)"],
+              ["02", "Backend Architecture (Spring Boot / Laravel / Express)"],
+              ["03", "Frontend Engineering (Angular / React / Flutter)"],
               ["04", "Auth · JWT · Security · Testing"],
-              ["05", "Gen AI · Microsoft Azure Foundry"],
+              ["05", "Mobile (Compose) · Telegram Bot · WebSocket"],
+              ["06", "Gen AI · Microsoft Azure Foundry"],
             ].map(([n, t]) => (
               <li key={n} className="flex items-start gap-4 group cursor-default" data-cursor="hover">
                 <span className="text-accent">{n}</span>

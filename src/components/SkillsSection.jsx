@@ -6,23 +6,27 @@ const SkillsSection = () => {
   const categories = [
     {
       label: "Web Development",
-      items: ["HTML", "CSS", "JavaScript", "TypeScript", "PHP 8.2", "Blade", "Tailwind CSS", "Bootstrap", "Vite"],
+      items: ["HTML", "CSS", "JavaScript", "TypeScript", "PHP 8.2", "Blade", "Next.js 15/16", "React 19", "Node.js", "Express.js", "Tailwind CSS", "Vite", "pnpm Monorepo"],
     },
     {
       label: "Backend",
-      items: ["Java 21", "Spring Boot 3.5", "Spring Security", "REST API", "JWT (JJWT 0.12)", "Lombok", "Laravel 11"],
+      items: ["Java 21", "Spring Boot 3.5", "Spring Security", "REST API", "JWT (JJWT 0.12)", "Lombok", "Laravel 11", "Node.js", "Express.js"],
     },
     {
       label: "Frontend",
-      items: ["Angular 17 Signals", "RxJS", "HttpInterceptorFn", "Alpine.js", "Chart.js", "Responsive Design"],
+      items: ["Angular 17 Signals", "RxJS", "HttpInterceptorFn", "Alpine.js", "React", "Next.js App Router", "Chart.js", "Responsive Design"],
     },
     {
       label: "Database",
-      items: ["MySQL", "SQL", "ER Diagram", "JPQL", "Query Optimization", "Indexing"],
+      items: ["MySQL", "PostgreSQL (Neon)", "SQL", "ER Diagram", "JPQL", "Sequelize", "Query Optimization", "Indexing"],
+    },
+    {
+      label: "Mobile & Automation",
+      items: ["Flutter", "Kotlin", "Jetpack Compose", "Room", "WorkManager", "Telegram Bot API", "WebSocket"],
     },
     {
       label: "Testing & DevOps",
-      items: ["Pest / PHPUnit", "Playwright E2E", "Postman", "Thunder Client", "Git", "GitHub PR/Review", "Maven"],
+      items: ["Pest / PHPUnit", "Playwright E2E", "Postman", "Thunder Client", "Git", "GitHub PR/Review", "Maven", "Vercel"],
     },
     {
       label: "AI & Cloud",
@@ -52,7 +56,7 @@ const SkillsSection = () => {
 
       <Marquee gradient={false} speed={35} direction="right" className="mb-16 md:mb-20">
         <div className="flex items-center gap-10 pr-10">
-          {["SPRING BOOT", "★", "ANGULAR", "★", "LARAVEL", "★", "AZURE", "★", "MYSQL", "★"].map((t, i) => (
+          {["SPRING BOOT", "★", "ANGULAR", "★", "LARAVEL", "★", "NEXT.JS", "★", "FLUTTER", "★", "AZURE", "★", "MYSQL", "★"].map((t, i) => (
             <span
               key={i}
               className={`font-display font-black uppercase tracking-tight text-[10vw] md:text-[7vw] leading-none ${i % 3 === 1 ? "text-accent" : ""}`}
